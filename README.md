@@ -15,7 +15,7 @@ Open `http://localhost:3000`. `npm run build` creates `dist/index.html`, the fiv
 
 ## Brand, navigation, and links
 
-The shared crown logo is implemented without React or a new icon dependency in `src/components/logo.js`, matching the supplied component’s espresso rounded-square, gold Crown stroke and TajiKraft wordmark. The responsive, keyboard-accessible shared navigation is in `src/components/navigation.js` with its small interaction controller and styles alongside it. A common footer includes all six routes, page-specific related reading and the main consultation product link.
+The shared crown logo is implemented without React or a new icon dependency in `src/components/logo.js`, matching the supplied component’s espresso rounded-square, gold Crown stroke and TajiKraft wordmark. The standalone `public/favicon.svg` reuses that crown mark and is copied into the generated site root. The responsive, keyboard-accessible shared navigation is in `src/components/navigation.js` with its small interaction controller and styles alongside it. A common footer includes all six routes, page-specific related reading and the main consultation product link.
 
 The site origin and consultation destination are centralized in `src/data/site-config.js`. Set `SITE_URL` to the verified production **origin only** (HTTPS, with no path) in the build environment. There is deliberately no default site domain: without this value, the build omits canonical URLs, `og:url`, structured data and `sitemap.xml`, and prints a warning rather than publishing incorrect URLs. Invalid values stop the build.
 
@@ -33,6 +33,7 @@ Build with `npm run build` and publish the contents of `dist/` to a static host 
 
 - `build.mjs` — central page copy, metadata and static generation.
 - `src/components/` — shared logo, header, footer, responsive navigation styles and menu behavior.
+- `public/favicon.svg` — standalone SVG favicon using the existing crown logo.
 - `src/data/images.js` — documented owner-supplied image URL configuration.
 - `src/data/site-config.js` — validated site-origin and consultation-product URL configuration.
 - `server.mjs` — local static preview server.
