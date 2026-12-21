@@ -1,0 +1,12 @@
+{
+  "name": "tajikraft-knowledge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An educational knowledge platform exploring hairstyles, hair characteristics, salon consultations and personalised beauty technology by TajiKraft.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "dev": "node server.mjs",
+    "preview": "node server.mjs"
+  }
+}
