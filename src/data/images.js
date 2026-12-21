@@ -2,66 +2,66 @@
 export const images = {
   "home.featured": {
     "url": "",
-    "alt": "Editorial hairstyle feature image; add an approved ImageKit URL."
+    "alt": "Placeholder for an editorial hairstyle feature image."
   },
   "hairstyles.waves": {
     "url": "",
-    "alt": "360 waves hairstyle reference; add an approved ImageKit URL."
+    "alt": "Placeholder for a 360 waves hairstyle reference."
   },
   "hairstyles.lowTaper": {
     "url": "",
-    "alt": "Low taper hairstyle reference; add an approved ImageKit URL."
+    "alt": "Placeholder for a low taper hairstyle reference."
   },
   "hairstyles.midTaper": {
     "url": "",
-    "alt": "Mid taper hairstyle reference; add an approved ImageKit URL."
+    "alt": "Placeholder for a mid taper hairstyle reference."
   },
   "hairstyles.highTaper": {
     "url": "",
-    "alt": "High taper hairstyle reference; add an approved ImageKit URL."
+    "alt": "Placeholder for a high taper hairstyle reference."
   },
   "hairstyles.shortCoils": {
     "url": "",
-    "alt": "Short coils hairstyle reference; add an approved ImageKit URL."
+    "alt": "Placeholder for a short coils hairstyle reference."
   },
   "hairstyles.twoStrandTwists": {
     "url": "",
-    "alt": "Two-strand twists hairstyle reference; add an approved ImageKit URL."
+    "alt": "Placeholder for a two-strand twists hairstyle reference."
   },
   "hairstyles.traditionalLocs": {
     "url": "",
-    "alt": "Traditional locs hairstyle reference; add an approved ImageKit URL."
+    "alt": "Placeholder for a traditional locs hairstyle reference."
   },
   "faceShapes.education": {
     "url": "",
-    "alt": "Educational face proportions illustration; add an approved ImageKit URL."
+    "alt": "Placeholder for an educational illustration of facial proportions."
   },
   "hair.textureStraight": {
     "url": "",
-    "alt": "Straight hair texture education illustration; add an approved ImageKit URL."
+    "alt": "Placeholder for an illustration of straight hair texture."
   },
   "hair.textureWavy": {
     "url": "",
-    "alt": "Wavy hair texture education illustration; add an approved ImageKit URL."
+    "alt": "Placeholder for an illustration of wavy hair texture."
   },
   "hair.textureCurly": {
     "url": "",
-    "alt": "Curly hair texture education illustration; add an approved ImageKit URL."
+    "alt": "Placeholder for an illustration of curly hair texture."
   },
   "hair.textureCoily": {
     "url": "",
-    "alt": "Coily hair texture education illustration; add an approved ImageKit URL."
+    "alt": "Placeholder for an illustration of coily hair texture."
   },
   "salon.consultation": {
     "url": "",
-    "alt": "Salon consultation image; add an approved ImageKit URL."
+    "alt": "Placeholder for a salon consultation image."
   },
   "process.consultation": {
     "url": "",
-    "alt": "TajiKraft consultation process image; add an approved ImageKit URL."
+    "alt": "Placeholder for the TajiKraft consultation process."
   },
   "about.mission": {
     "url": "",
-    "alt": "TajiKraft mission image; add an approved ImageKit URL."
+    "alt": "Placeholder for an image illustrating TajiKraft's mission."
   }
 };

@@ -4,6 +4,9 @@
   "private": true,
   "description": "An educational knowledge platform exploring hairstyles, hair characteristics, salon consultations and personalised beauty technology by TajiKraft.",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "build": "node build.mjs",
     "dev": "node server.mjs",
