@@ -21,6 +21,8 @@ The site origin and consultation destination are centralized in `src/data/site-c
 
 `TAJIKRAFT_PRODUCT_URL` defaults to the consultation product at `https://tajikraft.netlify.app/`. Set it only if that destination changes; it is validated separately from the Knowledge site origin.
 
+Google Analytics 4 is configured centrally in `src/data/site-config.js` and inserted into the shared `<head>` for all six public pages. The Google tag's normal configuration sends one automatic `page_view` per page load; no manual page-view event is added. Clicking a link to the consultation product sends `consultation_app_click` with the clicked URL in `link_url`. The site has no consent mechanism; this integration does not add one. Do not send names, phone numbers, photographs, or sensitive information to Analytics.
+
 ## Add approved ImageKit URLs
 
 Edit **`src/data/images.js`**. Replace an image entry's empty `url` with an owner-approved ImageKit URL and update its descriptive `alt`. The build reads this file directly and never rewrites it. Supplied images are lazy-loaded except for the homepage hero; empty entries render labelled placeholders with stable layout space. No image URLs are invented or bundled. A social image is emitted only when the corresponding approved URL is configured.

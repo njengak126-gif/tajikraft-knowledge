@@ -44,4 +44,5 @@ function parseProductUrl(value) {
 export const siteConfig = {
   siteUrl: parseSiteUrl(process.env.SITE_URL),
   productUrl: parseProductUrl(process.env.TAJIKRAFT_PRODUCT_URL?.trim() || productUrlDefault),
+  ga4MeasurementId: 'G-HVSQFVLXY4',
 };
